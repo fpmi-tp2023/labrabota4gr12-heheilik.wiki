@@ -7,7 +7,7 @@
 * диаграмма компонентов.
 
 ## Диаграмма вариантов использования
-[database-use-case.pdf](https://github.com/fpmi-tp2023/labrabota4gr12-heheilik/files/11379814/database-use-case.pdf)
+![database-use-case](https://user-images.githubusercontent.com/70373716/235844447-7695b7c5-ac80-4182-85e9-6362373e8fcd.png)
 
 ### Сценарий использования (один из случаев).
 1. Администратор отправляет запрос получения прибыли;
@@ -15,13 +15,13 @@
 3. Система возвращает результат администратору.
 
 ## Диаграмма деятельности
-[database-activity.pdf](https://github.com/fpmi-tp2023/labrabota4gr12-heheilik/files/11379838/database-activity.pdf)
+![database-activity](https://user-images.githubusercontent.com/70373716/235844484-6a5e17ee-4605-4166-a3cd-2d718f028c34.png)
 
 ## Диаграмма классов
-[database-class.pdf](https://github.com/fpmi-tp2023/labrabota4gr12-heheilik/files/11379851/database-class.pdf)
+![database-class](https://user-images.githubusercontent.com/70373716/235844531-67cbdafd-c1df-4d51-b2a8-4c4aae6657c8.png)
 
 ## Диаграмма последовательности
-[database-sequence.pdf](https://github.com/fpmi-tp2023/labrabota4gr12-heheilik/files/11379864/database-sequence.pdf)
+![database-sequence](https://user-images.githubusercontent.com/70373716/235844546-3bf34fe4-eeff-4d33-a168-f1a72b15fd85.png)
 
 ## Диаграмма компонентов
-[database-component.pdf](https://github.com/fpmi-tp2023/labrabota4gr12-heheilik/files/11379866/database-component.pdf)
+![database-component](https://user-images.githubusercontent.com/70373716/235844568-2424bc14-73bb-4df8-8dd5-560d3ba825d6.png)
